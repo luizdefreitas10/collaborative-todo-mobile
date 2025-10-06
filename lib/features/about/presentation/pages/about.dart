@@ -14,7 +14,7 @@ class _AboutPageState extends State<AboutPage> {
 
 
   void _goToHome() {
-    context.go('/');
+    context.go('/home');
   }
 
   @override

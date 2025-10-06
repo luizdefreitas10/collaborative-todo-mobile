@@ -23,13 +23,21 @@ class MyHomePage extends ConsumerWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Text('You have pushed the button this many times:'),
-            Text(
-              '$counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            ElevatedButton(
-              onPressed: () => context.push('/about'),
-              child: const Text('About Page'),
+            Text('$counter', style: Theme.of(context).textTheme.headlineMedium),
+            Center(
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  ElevatedButton(
+                    onPressed: () => context.push('/about'),
+                    child: const Text('About Page'),
+                  ),
+                  ElevatedButton(
+                    onPressed: () => context.push('/'),
+                    child: const Text('Logout'),
+                  ),
+                ],
+              ),
             ),
           ],
         ),
